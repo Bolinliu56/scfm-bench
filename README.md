@@ -6,8 +6,9 @@ Code and per-dataset results for the manuscript *"Evaluating single-cell foundat
 
 ```
 scripts/    analysis code (Python + shell) used to produce every number in the paper
-results/    per-dataset result JSONs: accuracies, balanced accuracies, silhouettes, ARIs,
-            per-dataset bootstrap intervals and vocabulary-ablation points
+results/    per-dataset result JSONs (accuracies, balanced accuracies, silhouettes, ARIs,
+            bootstrap intervals, ablation points) and the per-cell predictions (`*_pred.npz`)
+            from which every accuracy and every bootstrap interval can be recomputed
 tables/     the ledger (one row per dataset) and the generated manuscript tables
 ```
 
