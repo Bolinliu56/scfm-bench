@@ -257,7 +257,7 @@ One NVIDIA RTX 4090D (24 GB), PyTorch 2.8.0+cu128, scanpy 1.12.6. UCE embedding 
 
 ## Availability of data and materials
 
-All datasets analysed are public: GSE326370, GSE345730 and GSE334069 (NCBI GEO); Tabula Sapiens and Tabula Muris Senis (CELLxGENE Discover). The analysis code, the patches required to run UCE with the released weights, every per-dataset result file, and the scripts that regenerate each figure, table and quoted statistic — including an independent audit of 47 claims — are available at https://github.com/Bolinliu56/scfm-bench and archived at Zenodo (doi:10.5281/zenodo.25164703; concept doi:10.5281/zenodo.25164649). Raw data are not redistributed in the archive.
+All datasets analysed are public: GSE326370, GSE345730 and GSE334069 (NCBI GEO); Tabula Sapiens and Tabula Muris Senis (CELLxGENE Discover). The analysis code, the patches required to run UCE with the released weights, every per-dataset result file, and the scripts that regenerate each figure, table and quoted statistic — including an independent audit of 47 claims — are available at https://github.com/Bolinliu56/scfm-bench and archived at Zenodo (doi:10.5281/zenodo.25165123; concept doi:10.5281/zenodo.25164649). Raw data are not redistributed in the archive.
 
 ## Declarations
 
