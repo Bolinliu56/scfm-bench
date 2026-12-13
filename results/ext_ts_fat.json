@@ -1,0 +1,55 @@
+{
+  "cells": 30000,
+  "label": "cell_type",
+  "n_classes": 23,
+  "donor_col": "donor_id",
+  "n_donors": 6,
+  "label_counts_top": {
+    "B cell": 4680,
+    "CD4-positive, alpha-beta T cell": 3676,
+    "CD8-positive, alpha-beta T cell": 1699,
+    "T cell": 108,
+    "endothelial cell": 2200,
+    "erythrocyte": 88,
+    "fibroblast": 8238,
+    "hematopoietic precursor cell": 26,
+    "intermediate monocyte": 9,
+    "leukocyte": 57,
+    "macrophage": 4768,
+    "mast cell": 39,
+    "mature NK T cell": 110,
+    "mesenchymal stem cell": 7,
+    "mesenchymal stem cell of adipose tissue": 1218,
+    "monocyte": 291,
+    "muscle cell": 69,
+    "myofibroblast cell": 342,
+    "natural killer cell": 280,
+    "neutrophil": 1082,
+    "pericyte": 278,
+    "plasma cell": 95,
+    "smooth muscle cell": 640
+  },
+  "blocks": {
+    "pca50_hvg": {
+      "knn": 0.8705333333333334,
+      "balanced_acc": 0.5661214744942178,
+      "silhouette": 0.10439950972795486,
+      "ari_vs_curated": 0.4886939323437242,
+      "dim": 50
+    },
+    "random50_hvg": {
+      "knn": 0.8217666666666666,
+      "balanced_acc": 0.39797868931059593,
+      "silhouette": 0.05076939985156059,
+      "ari_vs_curated": 0.7219842438531403,
+      "dim": 50
+    },
+    "uce": {
+      "knn": 0.8694666666666667,
+      "balanced_acc": 0.5618611841107259,
+      "silhouette": 0.16613613069057465,
+      "ari_vs_curated": 0.4631180118456677,
+      "dim": 1280
+    }
+  }
+}

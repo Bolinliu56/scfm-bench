@@ -1,0 +1,45 @@
+{
+  "cells": 10151,
+  "label": "cell_type",
+  "n_classes": 13,
+  "donor_col": "donor_id",
+  "n_donors": 21,
+  "label_counts_top": {
+    "B cell": 413,
+    "CD4-positive, alpha-beta T cell": 42,
+    "CD8-positive, alpha-beta T cell": 64,
+    "Kupffer cell": 2808,
+    "T cell": 45,
+    "endothelial cell of hepatic sinusoid": 1292,
+    "hepatic stellate cell": 39,
+    "hepatocyte": 4091,
+    "mature NK T cell": 176,
+    "myeloid leukocyte": 516,
+    "natural killer cell": 594,
+    "neutrophil": 30,
+    "plasmacytoid dendritic cell": 41
+  },
+  "blocks": {
+    "pca50_hvg": {
+      "knn": 0.9634518766623978,
+      "balanced_acc": 0.8357857123466277,
+      "silhouette": 0.34979796409606934,
+      "ari_vs_curated": 0.24367207138852812,
+      "dim": 50
+    },
+    "random50_hvg": {
+      "knn": 0.9141956457491873,
+      "balanced_acc": 0.5378385422787978,
+      "silhouette": 0.22888949513435364,
+      "ari_vs_curated": 0.4236609271761448,
+      "dim": 50
+    },
+    "uce": {
+      "knn": 0.9495616195448724,
+      "balanced_acc": 0.7060310813565457,
+      "silhouette": 0.38122257590293884,
+      "ari_vs_curated": 0.30619253398166546,
+      "dim": 1280
+    }
+  }
+}

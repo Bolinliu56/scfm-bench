@@ -1,0 +1,56 @@
+{
+  "cells": 15000,
+  "label": "cell_type",
+  "n_classes": 24,
+  "donor_col": "donor_id",
+  "n_donors": 30,
+  "label_counts_top": {
+    "B cell": 2012,
+    "T cell": 940,
+    "epithelial cell of proximal tubule": 2185,
+    "fenestrated endothelial cell": 824,
+    "fibroblast": 93,
+    "kidney capillary endothelial cell": 92,
+    "kidney cell": 3,
+    "kidney collecting duct epithelial cell": 299,
+    "kidney collecting duct principal cell": 603,
+    "kidney cortex artery cell": 243,
+    "kidney distal convoluted tubule epithelial cell": 485,
+    "kidney interstitial fibroblast": 10,
+    "kidney loop of Henle ascending limb epithelial cell": 245,
+    "kidney loop of Henle thick ascending limb epithelial cell": 985,
+    "kidney proximal convoluted tubule epithelial cell": 2828,
+    "kidney proximal straight tubule epithelial cell": 63,
+    "leukocyte": 3,
+    "lymphocyte": 998,
+    "macrophage": 1021,
+    "mesangial cell": 216,
+    "natural killer cell": 47,
+    "plasma cell": 208,
+    "plasmatocyte": 325,
+    "tuft cell": 272
+  },
+  "blocks": {
+    "pca50_hvg": {
+      "knn": 0.8926666666666667,
+      "balanced_acc": 0.7059502259430338,
+      "silhouette": 0.11896142363548279,
+      "ari_vs_curated": 0.5754394434929841,
+      "dim": 50
+    },
+    "random50_hvg": {
+      "knn": 0.7922,
+      "balanced_acc": 0.5674638119034511,
+      "silhouette": 0.046390507370233536,
+      "ari_vs_curated": 0.6328019836550524,
+      "dim": 50
+    },
+    "uce": {
+      "knn": 0.8246666666666667,
+      "balanced_acc": 0.6200377086569354,
+      "silhouette": 0.07678457349538803,
+      "ari_vs_curated": 0.5062046627289131,
+      "dim": 1280
+    }
+  }
+}

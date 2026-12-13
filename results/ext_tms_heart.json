@@ -1,0 +1,48 @@
+{
+  "cells": 15000,
+  "label": "cell_type",
+  "n_classes": 16,
+  "donor_col": "donor_id",
+  "n_donors": 27,
+  "label_counts_top": {
+    "B cell": 291,
+    "T cell": 157,
+    "cardiac muscle cell": 277,
+    "cardiac neuron": 64,
+    "cardiac valve cell": 263,
+    "endocardial cell": 876,
+    "endothelial cell of coronary artery": 4872,
+    "erythrocyte": 301,
+    "fibroblast of cardiac tissue": 5026,
+    "leukocyte": 781,
+    "macrophage": 71,
+    "mast cell": 56,
+    "monocyte": 1058,
+    "regular atrial cardiac myocyte": 344,
+    "regular ventricular cardiac myocyte": 119,
+    "smooth muscle cell": 444
+  },
+  "blocks": {
+    "pca50_hvg": {
+      "knn": 0.9532666666666667,
+      "balanced_acc": 0.8780204836172675,
+      "silhouette": 0.21293528378009796,
+      "ari_vs_curated": 0.5729541055091312,
+      "dim": 50
+    },
+    "random50_hvg": {
+      "knn": 0.8705333333333334,
+      "balanced_acc": 0.6227555108463292,
+      "silhouette": 0.0626220703125,
+      "ari_vs_curated": 0.8634546291093612,
+      "dim": 50
+    },
+    "uce": {
+      "knn": 0.9577333333333333,
+      "balanced_acc": 0.871856483953936,
+      "silhouette": 0.3000289499759674,
+      "ari_vs_curated": 0.552665857638329,
+      "dim": 1280
+    }
+  }
+}

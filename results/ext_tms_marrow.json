@@ -1,0 +1,55 @@
+{
+  "cells": 14998,
+  "label": "cell_type",
+  "n_classes": 23,
+  "donor_col": "donor_id",
+  "n_donors": 30,
+  "label_counts_top": {
+    "CD4-positive, alpha-beta T cell": 92,
+    "basophil": 42,
+    "early pro-B cell": 20,
+    "erythroblast": 624,
+    "erythroid progenitor cell, mammalian": 111,
+    "granulocyte": 3794,
+    "granulocyte monocyte progenitor cell": 82,
+    "granulocytopoietic cell": 2262,
+    "hematopoietic precursor cell": 599,
+    "hematopoietic stem cell": 899,
+    "immature B cell": 356,
+    "late pro-B cell": 266,
+    "macrophage": 391,
+    "mature alpha-beta T cell": 82,
+    "megakaryocyte-erythroid progenitor cell": 494,
+    "monocyte": 673,
+    "naive B cell": 894,
+    "naive T cell": 482,
+    "natural killer cell": 155,
+    "plasma cell": 130,
+    "precursor B cell": 481,
+    "proerythroblast": 991,
+    "promonocyte": 1078
+  },
+  "blocks": {
+    "pca50_hvg": {
+      "knn": 0.8851846912921723,
+      "balanced_acc": 0.7204401040478876,
+      "silhouette": -0.042407263070344925,
+      "ari_vs_curated": 0.38593666740987553,
+      "dim": 50
+    },
+    "random50_hvg": {
+      "knn": 0.7350980130684092,
+      "balanced_acc": 0.49639718876486993,
+      "silhouette": -0.06762207299470901,
+      "ari_vs_curated": 0.46085742902991267,
+      "dim": 50
+    },
+    "uce": {
+      "knn": 0.8874516602213629,
+      "balanced_acc": 0.7300217129666714,
+      "silhouette": -0.025136200711131096,
+      "ari_vs_curated": 0.4488891449947543,
+      "dim": 1280
+    }
+  }
+}

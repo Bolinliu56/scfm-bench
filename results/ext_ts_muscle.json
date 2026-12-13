@@ -1,0 +1,60 @@
+{
+  "cells": 29995,
+  "label": "cell_type",
+  "n_classes": 28,
+  "donor_col": "donor_id",
+  "n_donors": 6,
+  "label_counts_top": {
+    "B cell": 25,
+    "CD4-positive, alpha-beta T cell": 344,
+    "CD8-positive, alpha-beta T cell": 938,
+    "T cell": 64,
+    "basophil": 7,
+    "capillary endothelial cell": 2128,
+    "endothelial cell": 2258,
+    "endothelial cell of artery": 119,
+    "endothelial cell of lymphatic vessel": 103,
+    "endothelial cell of vascular tree": 455,
+    "epithelial cell": 29,
+    "erythrocyte": 78,
+    "fast muscle cell": 324,
+    "granulocyte": 63,
+    "intermediate monocyte": 3,
+    "macrophage": 1724,
+    "mast cell": 48,
+    "mature NK T cell": 69,
+    "mesenchymal stem cell": 14972,
+    "monocyte": 19,
+    "myeloid dendritic cell": 6,
+    "natural killer cell": 53,
+    "neutrophil": 114,
+    "pericyte": 1551,
+    "skeletal muscle satellite stem cell": 3971,
+    "slow muscle cell": 121,
+    "smooth muscle cell": 148,
+    "tendon cell": 261
+  },
+  "blocks": {
+    "pca50_hvg": {
+      "knn": 0.9251541923653942,
+      "balanced_acc": 0.5454045186436393,
+      "silhouette": 0.21011562645435333,
+      "ari_vs_curated": 0.3318810297810915,
+      "dim": 50
+    },
+    "random50_hvg": {
+      "knn": 0.8628438073012169,
+      "balanced_acc": 0.3845204700241512,
+      "silhouette": 0.08030037581920624,
+      "ari_vs_curated": 0.5863029363825276,
+      "dim": 50
+    },
+    "uce": {
+      "knn": 0.9129521586931155,
+      "balanced_acc": 0.4778775042241437,
+      "silhouette": 0.18728381395339966,
+      "ari_vs_curated": 0.36097213409035583,
+      "dim": 1280
+    }
+  }
+}

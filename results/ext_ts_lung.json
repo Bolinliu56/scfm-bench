@@ -1,0 +1,65 @@
+{
+  "cells": 29999,
+  "label": "cell_type",
+  "n_classes": 33,
+  "donor_col": "donor_id",
+  "n_donors": 4,
+  "label_counts_top": {
+    "B cell": 309,
+    "CD4-positive, alpha-beta T cell": 980,
+    "CD8-positive, alpha-beta T cell": 851,
+    "adventitial cell": 273,
+    "alveolar adventitial fibroblast": 517,
+    "basal cell": 1841,
+    "basophil": 610,
+    "bronchial smooth muscle cell": 96,
+    "capillary endothelial cell": 3278,
+    "classical monocyte": 741,
+    "club cell": 801,
+    "endothelial cell of artery": 824,
+    "endothelial cell of lymphatic vessel": 142,
+    "intermediate monocyte": 1288,
+    "lung multiciliated epithelial cell": 538,
+    "macrophage": 7396,
+    "mature NK T cell": 72,
+    "mesothelial cell": 5,
+    "monocyte": 235,
+    "myeloid dendritic cell": 16,
+    "natural killer cell": 465,
+    "neutrophil": 177,
+    "non-classical monocyte": 249,
+    "pericyte": 337,
+    "plasma cell": 69,
+    "plasmacytoid dendritic cell": 7,
+    "pulmonary alveolar type 1 cell": 1451,
+    "pulmonary alveolar type 2 cell": 5262,
+    "pulmonary ionocyte": 13,
+    "respiratory tract goblet cell": 459,
+    "serous cell of epithelium of bronchus": 8,
+    "vascular associated smooth muscle cell": 63,
+    "vein endothelial cell": 626
+  },
+  "blocks": {
+    "pca50_hvg": {
+      "knn": 0.8890629687656255,
+      "balanced_acc": 0.6689819990422946,
+      "silhouette": 0.23474770784378052,
+      "ari_vs_curated": 0.4288614088424739,
+      "dim": 50
+    },
+    "random50_hvg": {
+      "knn": 0.8230274342478082,
+      "balanced_acc": 0.5232588781850785,
+      "silhouette": 0.11615169793367386,
+      "ari_vs_curated": 0.5344536982276092,
+      "dim": 50
+    },
+    "uce": {
+      "knn": 0.892963098769959,
+      "balanced_acc": 0.6608396321654486,
+      "silhouette": 0.22009418904781342,
+      "ari_vs_curated": 0.5107016289965164,
+      "dim": 1280
+    }
+  }
+}

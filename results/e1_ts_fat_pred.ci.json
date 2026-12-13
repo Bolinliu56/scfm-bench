@@ -1,0 +1,33 @@
+{
+  "n_boot": 300,
+  "cluster": "donor",
+  "blocks": {
+    "labels_hvg": {
+      "n_cells": 30000,
+      "n_clusters": 6,
+      "accuracy": {
+        "uce": 0.8644333333333334,
+        "pca50_hvg": 0.9762666666666666,
+        "random50_hvg": 0.8172666666666667
+      },
+      "delta": {
+        "uce-pca50_hvg": {
+          "delta": -0.11183333333333323,
+          "lo": -0.14677226754743034,
+          "hi": -0.07779715060573493
+        },
+        "uce-random50_hvg": {
+          "delta": 0.04716666666666669,
+          "lo": -0.007021343128669616,
+          "hi": 0.12769730486834802
+        }
+      }
+    },
+    "labels_subset": {
+      "n_cells": 30000,
+      "n_clusters": 6,
+      "accuracy": {},
+      "delta": {}
+    }
+  }
+}

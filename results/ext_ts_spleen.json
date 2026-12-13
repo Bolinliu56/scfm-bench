@@ -1,0 +1,54 @@
+{
+  "cells": 29995,
+  "label": "cell_type",
+  "n_classes": 22,
+  "donor_col": "donor_id",
+  "n_donors": 6,
+  "label_counts_top": {
+    "B cell": 7053,
+    "CD4-positive, alpha-beta T cell": 1164,
+    "CD8-positive, alpha-beta T cell": 4678,
+    "T cell": 60,
+    "classical monocyte": 1880,
+    "endothelial cell": 564,
+    "erythrocyte": 187,
+    "hematopoietic precursor cell": 23,
+    "innate lymphoid cell": 85,
+    "intermediate monocyte": 187,
+    "macrophage": 1181,
+    "mature NK T cell": 413,
+    "monocyte": 1297,
+    "myeloid dendritic cell": 10,
+    "naive thymus-derived CD4-positive, alpha-beta T cell": 986,
+    "naive thymus-derived CD8-positive, alpha-beta T cell": 265,
+    "natural killer cell": 1727,
+    "neutrophil": 6310,
+    "non-classical monocyte": 50,
+    "plasma cell": 1710,
+    "platelet": 16,
+    "regulatory T cell": 149
+  },
+  "blocks": {
+    "pca50_hvg": {
+      "knn": 0.8688114685780963,
+      "balanced_acc": 0.5443984937213953,
+      "silhouette": 0.06629649549722672,
+      "ari_vs_curated": 0.5879708619002365,
+      "dim": 50
+    },
+    "random50_hvg": {
+      "knn": 0.7953325554259043,
+      "balanced_acc": 0.43935730397396094,
+      "silhouette": 0.03768060728907585,
+      "ari_vs_curated": 0.6811171018280926,
+      "dim": 50
+    },
+    "uce": {
+      "knn": 0.9010501750291715,
+      "balanced_acc": 0.6784665888064457,
+      "silhouette": 0.22909648716449738,
+      "ari_vs_curated": 0.5524981585594928,
+      "dim": 1280
+    }
+  }
+}

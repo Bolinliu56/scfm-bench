@@ -1,0 +1,51 @@
+{
+  "cells": 30000,
+  "blocks": {
+    "labels_subset": [
+      {
+        "method": "pca50_subset",
+        "dim": 50,
+        "silhouette": 0.1593865305185318,
+        "knn": 0.9865666666666667,
+        "ari": 1.0
+      },
+      {
+        "method": "random50_subset",
+        "dim": 50,
+        "silhouette": -0.03373105078935623,
+        "knn": 0.5396333333333333,
+        "ari": 0.2824726415782293
+      },
+      {
+        "method": "uce",
+        "dim": 1280,
+        "silhouette": 0.08234822750091553,
+        "knn": 0.8757,
+        "ari": 0.5732159883311497
+      }
+    ],
+    "labels_hvg": [
+      {
+        "method": "pca50_hvg",
+        "dim": 50,
+        "silhouette": 0.14825627207756042,
+        "knn": 0.9781,
+        "ari": 1.0
+      },
+      {
+        "method": "random50_hvg",
+        "dim": 50,
+        "silhouette": 0.040908701717853546,
+        "knn": 0.7968,
+        "ari": 0.5867563885900674
+      },
+      {
+        "method": "uce",
+        "dim": 1280,
+        "silhouette": 0.10922503471374512,
+        "knn": 0.8927,
+        "ari": 0.5786977941360156
+      }
+    ]
+  }
+}

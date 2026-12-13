@@ -1,0 +1,38 @@
+{
+  "cells": 3834,
+  "label": "cell_type",
+  "n_classes": 6,
+  "donor_col": "donor_id",
+  "n_donors": 13,
+  "label_counts_top": {
+    "B cell": 2851,
+    "CD4-positive, alpha-beta T cell": 414,
+    "CD8-positive, alpha-beta T cell": 354,
+    "granulocyte": 21,
+    "natural killer cell": 87,
+    "proerythroblast": 107
+  },
+  "blocks": {
+    "pca50_hvg": {
+      "knn": 0.9791340636411059,
+      "balanced_acc": 0.8986397652468417,
+      "silhouette": 0.3492792546749115,
+      "ari_vs_curated": 0.2362144576964419,
+      "dim": 50
+    },
+    "random50_hvg": {
+      "knn": 0.8870631194574856,
+      "balanced_acc": 0.5690925421677457,
+      "silhouette": 0.14509014785289764,
+      "ari_vs_curated": 0.2055009695435757,
+      "dim": 50
+    },
+    "uce": {
+      "knn": 0.9660928534167971,
+      "balanced_acc": 0.9140924539749573,
+      "silhouette": 0.30114439129829407,
+      "ari_vs_curated": 0.11507656832223798,
+      "dim": 1280
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "cells": 15000,
+  "label": "cell_type",
+  "n_classes": 9,
+  "donor_col": "donor_id",
+  "n_donors": 30,
+  "label_counts_top": {
+    "B cell": 787,
+    "Schwann cell": 137,
+    "T cell": 634,
+    "cell of skeletal muscle": 87,
+    "endothelial cell": 3364,
+    "macrophage": 1281,
+    "mesenchymal stem cell": 6421,
+    "skeletal muscle satellite cell": 1762,
+    "smooth muscle cell": 527
+  },
+  "blocks": {
+    "pca50_hvg": {
+      "knn": 0.9883333333333333,
+      "balanced_acc": 0.9811965205196826,
+      "silhouette": 0.25661996006965637,
+      "ari_vs_curated": 0.36709377667408916,
+      "dim": 50
+    },
+    "random50_hvg": {
+      "knn": 0.9652,
+      "balanced_acc": 0.8897813214772794,
+      "silhouette": 0.10309787839651108,
+      "ari_vs_curated": 0.4900803086475131,
+      "dim": 50
+    },
+    "uce": {
+      "knn": 0.9862,
+      "balanced_acc": 0.9632186171364666,
+      "silhouette": 0.3419010639190674,
+      "ari_vs_curated": 0.37878585336795884,
+      "dim": 1280
+    }
+  }
+}
